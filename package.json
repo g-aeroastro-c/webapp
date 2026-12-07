@@ -17,11 +17,11 @@
     "clsx": "^2.1.1",
     "framer-motion": "^12.18.1",
     "lucide-react": "^0.515.0",
-    "next": "15.3.3",
+    "next": "15.3.9",
     "ngrok": "^5.0.0-beta.2",
     "nodemailer": "^7.0.5",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
+    "react": "^19.1.10",
+    "react-dom": "^19.1.10",
     "tailwind-merge": "^3.3.1"
   },
   "devDependencies": {
@@ -32,7 +32,7 @@
     "@types/react-dom": "^19",
     "autoprefixer": "^10.4.21",
     "eslint": "^9",
-    "eslint-config-next": "15.3.3",
+    "eslint-config-next": "15.3.9",
     "postcss": "^8.5.5",
     "tailwindcss": "^4.1.10",
     "tw-animate-css": "^1.3.4",
